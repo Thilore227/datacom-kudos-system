@@ -1,0 +1,26 @@
+test_admin_only_all_routes (__main__.KudosTests.test_admin_only_all_routes) ... ok
+test_authentication_expiry_logout_and_deactivation (__main__.KudosTests.test_authentication_expiry_logout_and_deactivation) ... ok
+test_client_login_throttle (__main__.KudosTests.test_client_login_throttle) ... ok
+test_colleagues_and_invalid_recipients (__main__.KudosTests.test_colleagues_and_invalid_recipients) ... ok
+test_create_persistence_whitespace_and_unicode (__main__.KudosTests.test_create_persistence_whitespace_and_unicode) ... ok
+test_csrf_and_origin_enforced (__main__.KudosTests.test_csrf_and_origin_enforced) ... ok
+test_current_role_checked_each_request (__main__.KudosTests.test_current_role_checked_each_request) ... ok
+test_deletion_does_not_reset_rate_limit (__main__.KudosTests.test_deletion_does_not_reset_rate_limit) ... ok
+test_duplicate_window_and_rate_window (__main__.KudosTests.test_duplicate_window_and_rate_window) ... ok
+test_hide_restore_delete_and_audit (__main__.KudosTests.test_hide_restore_delete_and_audit) ... ok
+test_login_cookie_and_no_password_exposure (__main__.KudosTests.test_login_cookie_and_no_password_exposure) ... ok
+test_login_generic_error_inactive_and_throttle (__main__.KudosTests.test_login_generic_error_inactive_and_throttle) ... ok
+test_malformed_body_content_type_size_and_routes (__main__.KudosTests.test_malformed_body_content_type_size_and_routes) ... ok
+test_message_boundaries_and_forged_sender (__main__.KudosTests.test_message_boundaries_and_forged_sender) ... ok
+test_moderation_validation_and_atomic_audit (__main__.KudosTests.test_moderation_validation_and_atomic_audit) ... ok
+test_pagination_newest_first_and_empty (__main__.KudosTests.test_pagination_newest_first_and_empty) ... ok
+test_parallel_duplicate_is_atomic (__main__.KudosTests.test_parallel_duplicate_is_atomic) ... ok
+test_parallel_rate_limit_is_atomic (__main__.KudosTests.test_parallel_rate_limit_is_atomic) ... ok
+test_password_hashes_are_salted_and_verified (__main__.KudosTests.test_password_hashes_are_salted_and_verified) ... ok
+test_sql_and_html_are_plain_text (__main__.KudosTests.test_sql_and_html_are_plain_text) ... ok
+test_static_security_headers_and_secure_cookie (__main__.KudosTests.test_static_security_headers_and_secure_cookie) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 26.470s
+
+OK

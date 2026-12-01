@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kudos · A little recognition goes a long way</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><a class="brand" href="/" aria-label="Kudos home"><span class="brand-icon">✳</span> kudos<span class="brand-note">OUR PEOPLE, CELEBRATED</span></a><div id="identity" hidden><span id="current-user"></span><button id="logout" class="quiet">Sign out</button></div></header>
+<main>
+<div class="intro"><span class="eyebrow">SMALL WORDS. BIG IMPACT.</span><h1>Good work deserves<br>a little <em>recognition.</em></h1><p>Celebrate the people who make your day better.</p></div>
+<p id="status" role="status" aria-live="polite"></p>
+<section id="login-panel" class="panel login" hidden><span class="eyebrow">WELCOME BACK</span><h2>Sign in to your team</h2><p>Use your administrator-provided employee account.</p><form id="login-form"><label for="email">Work email</label><input id="email" type="email" required autocomplete="username"><label for="password">Password</label><input id="password" type="password" required autocomplete="current-password"><button type="submit">Sign in</button></form></section>
+<div id="dashboard" hidden>
+<nav aria-label="Dashboard views"><button id="team-tab" class="tab selected" aria-pressed="true">Team feed</button><button id="admin-tab" class="tab" hidden aria-pressed="false">Moderation</button></nav>
+<div id="team-view" class="layout">
+<section class="panel compose"><span class="eyebrow">MAKE SOMEONE'S DAY</span><h2>Send a little kudos</h2><form id="compose-form"><label for="recipient">Who made a difference?</label><select id="recipient" required><option value="">Choose a colleague</option></select><label for="message">What would you like to say?</label><textarea id="message" rows="6" placeholder="Thank you for…" required></textarea><p id="counter" class="counter">0 / 500 characters</p><p class="hint">Your message will be shared with everyone in your team.</p><button id="send" type="submit">Send kudos</button></form></section>
+<section aria-labelledby="feed-title"><div class="section-heading"><div><span class="eyebrow">A LITTLE APPRECIATION</span><h2 id="feed-title">Around the team</h2></div><button id="refresh" class="quiet">Refresh</button></div><div id="feed" class="cards"></div><button id="more" class="quiet more" hidden>Load more</button></section>
+</div>
+<section id="admin-view" hidden><div class="section-heading"><div><span class="eyebrow">CARE FOR YOUR COMMUNITY</span><h2>Moderation</h2></div><button id="admin-refresh" class="quiet">Refresh</button></div><p>Hide messages from the team feed, restore them, or permanently delete them. Every action requires a reason.</p><div id="admin-feed" class="cards"></div><button id="admin-more" class="quiet more" hidden>Load more messages</button><h2>Moderation history</h2><div id="audit" class="cards"></div><button id="audit-more" class="quiet more" hidden>Load more history</button></section>
+</div>
+<footer>Built around the people who make a difference.<span>Datacom · Forage learning project</span></footer>
+</main></body></html>
